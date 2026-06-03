@@ -1,0 +1,10 @@
+Options -Indexes
+RewriteEngine On
+RewriteBase /
+
+# บังคับ HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Redirect ลิงก์สั้น
+RewriteRule ^go/([a-zA-Z0-9]+)/?$ /go.php?c=$1 [L,QSA]

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="32" fill="#1a0a0a"/>
+  <rect x="50" y="30" width="90" height="110" rx="8" fill="#2a0a0a" stroke="#E24B4A" stroke-width="3"/>
+  <rect x="50" y="30" width="90" height="30" rx="8" fill="#E24B4A"/>
+  <text x="95" y="52" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="900" fill="#fff">PDF</text>
+  <rect x="63" y="75" width="64" height="6" rx="3" fill="#E24B4A" opacity="0.5"/>
+  <rect x="63" y="88" width="50" height="6" rx="3" fill="#E24B4A" opacity="0.3"/>
+  <rect x="63" y="101" width="58" height="6" rx="3" fill="#E24B4A" opacity="0.3"/>
+  <path d="M95 148 L95 178" stroke="#c9a84c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M80 163 L95 178 L110 163" fill="none" stroke="#c9a84c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M75 148 L115 148" stroke="#c9a84c" stroke-width="3" stroke-linecap="round"/>
+  <text x="100" y="196" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#E24B4A">COMPRESS PDF</text>
+</svg>

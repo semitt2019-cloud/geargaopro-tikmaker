@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="32" fill="#0a0f1a"/>
+  <rect x="20" y="82" width="100" height="36" rx="18" fill="#1e3a6e" stroke="#378ADD" stroke-width="2"/>
+  <text x="70" y="107" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#60a5fa">geargao.pro</text>
+  <path d="M130 100 L155 100" stroke="#c9a84c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M148 92 L158 100 L148 108" fill="none" stroke="#c9a84c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="25" y="58" width="150" height="8" rx="4" fill="#1e3a6e" opacity="0.5"/>
+  <rect x="25" y="134" width="110" height="8" rx="4" fill="#1e3a6e" opacity="0.5"/>
+  <text x="100" y="175" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#378ADD">URL SHORTENER</text>
+</svg>
